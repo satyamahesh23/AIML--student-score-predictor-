@@ -32,9 +32,7 @@ data = pd.DataFrame({
 print("First 5 rows of our dataset:")
 print(data)     
 
-     # .head() shows just the first 5 rows so we
-
- # Here X = hours studied, y = exam score.
+   
 
 x=data[["Hours_Studied"]] ## shape: (50, 1) -> 50 rows, 1 column
 y = data["Exam_Score"]        # shape: (50,)   -> 50 rows (1D is fine for y)
@@ -84,10 +82,9 @@ output_path = "/mnt/user-data/outputs/day1_score_prediction_plot.png"
 plt.savefig(output_path, dpi=150, bbox_inches="tight")
 print(f"\nPlot saved to: {output_path}")
  
- 
-# -----------------------------------------------------------------------
+
 # STEP 8: USE THE MODEL ON A BRAND NEW, REAL-WORLD EXAMPLE
-# -----------------------------------------------------------------------
+
 
 new_hours = pd.DataFrame({"Hours_Studied": [6.5]})  # a new student who
                                                       # studied 6.5 hours
